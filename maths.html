@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PROFIT-X | Profit Maximisation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PROFIT-X</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#industries">Industries</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#graphs">Graphs</a>
+        <a href="#conclusion">Conclusion</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="tag">MATHEMATICAL BUSINESS ANALYSIS</p>
+
+        <h1>PROFIT <span>MAXIMISATION</span></h1>
+
+        <h2>In Small-Scale Industries</h2>
+
+        <p>
+            A mathematical approach to understanding business
+            costs, revenue and maximum profit using differentiation.
+        </p>
+
+        <a href="#calculator" class="btn">
+            Explore Calculator
+        </a>
+
+    </div>
+
+    <div class="hero-card">
+        <h3>Business Analytics</h3>
+        <h1>₹50,000</h1>
+        <p>Illustrative Maximum Profit</p>
+        <div class="progress">
+            <div></div>
+        </div>
+        <small>Profit analysis dashboard</small>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="section-title">About The Project</h2>
+
+    <div class="about-box">
+
+        <p>
+            Profit maximisation is an important concept in
+            business economics and mathematics. Small-scale
+            industries need to manage their production costs
+            and selling prices to achieve better profits.
+        </p>
+
+        <p>
+            This project demonstrates how mathematical
+            techniques, especially differentiation, can
+            help identify the production level that gives
+            maximum profit.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- INDUSTRIES -->
+
+<section id="industries">
+
+    <h2 class="section-title">Small-Scale Industries</h2>
+
+    <div class="industry-container">
+
+        <div class="industry">
+            <h3>🥐 Bakery</h3>
+            <p>Bread, cakes and biscuits manufacturing.</p>
+        </div>
+
+        <div class="industry">
+            <h3>👕 Textile</h3>
+            <p>Clothing and fabric production.</p>
+        </div>
+
+        <div class="industry">
+            <h3>🕯 Candle Making</h3>
+            <p>Decorative and scented candles.</p>
+        </div>
+
+        <div class="industry">
+            <h3>🧼 Soap Manufacturing</h3>
+            <p>Handmade and organic soap production.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MATHEMATICAL FORMULAS -->
+
+<section id="formulas">
+
+    <h2 class="section-title">Mathematical Models</h2>
+
+    <div class="formula-container">
+
+        <div class="formula">
+            <h3>Total Cost</h3>
+            <p>TC = FC + VC</p>
+        </div>
+
+        <div class="formula">
+            <h3>Total Revenue</h3>
+            <p>TR = SP × Q</p>
+        </div>
+
+        <div class="formula">
+            <h3>Total Profit</h3>
+            <p>P = TR − TC</p>
+        </div>
+
+        <div class="formula">
+            <h3>Maximum Profit</h3>
+            <p>P'(x) = 0</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALCULATOR -->
+
+<section id="calculator">
+
+    <h2 class="section-title">Profit Calculator</h2>
+
+    <div class="calculator">
+
+        <label>Fixed Cost (₹)</label>
+        <input type="number" id="fixedCost" value="500">
+
+        <label>Variable Cost Per Unit (₹)</label>
+        <input type="number" id="variableCost" value="20">
+
+        <label>Selling Price Per Unit (₹)</label>
+        <input type="number" id="sellingPrice" value="50">
+
+        <label>Quantity Produced</label>
+        <input type="number" id="quantity" value="100">
+
+        <button onclick="calculateProfit()">
+            Calculate Profit
+        </button>
+
+        <div class="result">
+
+            <h3>Calculation Results</h3>
+
+            <p id="totalCost">Total Cost: ₹0</p>
+
+            <p id="revenue">Total Revenue: ₹0</p>
+
+            <p id="profit">Total Profit: ₹0</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MAXIMUM PROFIT -->
+
+<section id="maximum">
+
+    <h2 class="section-title">
+        Maximum Profit Calculator
+    </h2>
+
+    <div class="calculator">
+
+        <p>
+            Consider the profit function:
+        </p>
+
+        <h3>P(x) = -2x² + 80x - 300</h3>
+
+        <button onclick="maximumProfit()">
+            Find Maximum Profit
+        </button>
+
+        <div class="result">
+
+            <p id="maxQuantity"></p>
+
+            <p id="maxProfit"></p>
+
+            <p id="derivative"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GRAPHS -->
+
+<section id="graphs">
+
+    <h2 class="section-title">
+        Profit Analysis Graph
+    </h2>
+
+    <div class="chart-box">
+
+        <canvas id="profitChart"></canvas>
+
+    </div>
+
+    <button onclick="drawGraph()">
+        Generate Graph
+    </button>
+
+</section>
+
+<!-- CASE STUDY -->
+
+<section id="case">
+
+    <h2 class="section-title">Case Study</h2>
+
+    <div class="about-box">
+
+        <h3>Bakery Industry Example</h3>
+
+        <p>
+            Consider a small bakery that manufactures cakes.
+            The bakery has fixed expenses such as rent and
+            equipment maintenance. It also has variable
+            expenses such as ingredients and packaging.
+        </p>
+
+        <p>
+            By calculating total cost and revenue, the
+            bakery can understand its profit. Using
+            differentiation, it can identify the production
+            quantity that maximises profit.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONCLUSION -->
+
+<section id="conclusion">
+
+    <h2 class="section-title">Conclusion</h2>
+
+    <div class="about-box">
+
+        <p>
+            This project explains the importance of
+            mathematical techniques in small-scale industries.
+            Cost analysis, revenue calculations and
+            differentiation help businesses understand
+            their profit levels.
+        </p>
+
+        <p>
+            Profit maximisation provides a mathematical
+            foundation for better production and business
+            decisions.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h2>PROFIT-X</h2>
+
+    <p>
+        Mathematical Analysis of Profit Maximisation
+        in Small-Scale Industries
+    </p>
+
+    <p>© 2026 PROFIT-X | Maths Project</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
